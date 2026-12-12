@@ -141,3 +141,4 @@
 - [Count of Prime Numbers till N](takeuforward/count-of-prime-numbers-till-n/) - TakeUForward
 - [Two Sum](takeuforward/two-sum/) - TakeUForward
 - [2124. Check if All A's Appears Before All B's](leetcode/2124-check-if-all-as-appears-before-all-bs/) - LeetCode
+- [Match Employees With Their Salaries](takeuforward/match-employees-with-their-salaries/) - TakeUForward
