@@ -147,3 +147,4 @@
 - [Employees Earning More Than Their Manager](takeuforward/employees-earning-more-than-their-manager/) - TakeUForward
 - [Odd Non-Boring Movies](takeuforward/odd-non-boring-movies/) - TakeUForward
 - [Non-Referred Customers](takeuforward/non-referred-customers/) - TakeUForward
+- [Low Bonus Employees](takeuforward/low-bonus-employees/) - TakeUForward
