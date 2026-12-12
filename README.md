@@ -144,3 +144,4 @@
 - [Match Employees With Their Salaries](takeuforward/match-employees-with-their-salaries/) - TakeUForward
 - [Big Countries](takeuforward/big-countries/) - TakeUForward
 - [Combine Active and Archived Users](takeuforward/combine-active-and-archived-users/) - TakeUForward
+- [Employees Earning More Than Their Manager](takeuforward/employees-earning-more-than-their-manager/) - TakeUForward
