@@ -149,3 +149,4 @@
 - [Non-Referred Customers](takeuforward/non-referred-customers/) - TakeUForward
 - [Low Bonus Employees](takeuforward/low-bonus-employees/) - TakeUForward
 - [1470. Shuffle the Array](leetcode/1470-shuffle-the-array/) - LeetCode
+- [485. Max Consecutive Ones](leetcode/0485-max-consecutive-ones/) - LeetCode
