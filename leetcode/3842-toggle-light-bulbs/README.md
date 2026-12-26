@@ -66,4 +66,5 @@
 | Solution | Language | Runtime | Memory | Tests passed | Saved |
 |---|---|---|---|---|---|
 | [toggle-light-bulbs.cpp](toggle-light-bulbs.cpp) | C++ | 7 ms, beats 24.95% | 34.6 MB, beats 11.16% | 1000/1000 | [2026-12-26](https://leetcode.com/submissions/detail/2225343063/) |
+| [toggle-light-bulbs-2.cpp](toggle-light-bulbs-2.cpp) | C++ | 2 ms, beats 76.15% | 34.5 MB, beats 23.63% | 1000/1000 | [2026-12-26](https://leetcode.com/submissions/detail/2225346779/) |
 <!-- solvelogs:solutions:end -->
