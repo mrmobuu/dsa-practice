@@ -151,3 +151,4 @@
 - [1470. Shuffle the Array](leetcode/1470-shuffle-the-array/) - LeetCode
 - [485. Max Consecutive Ones](leetcode/0485-max-consecutive-ones/) - LeetCode
 - [319. Bulb Switcher](leetcode/0319-bulb-switcher/) - LeetCode
+- [3842. Toggle Light Bulbs](leetcode/3842-toggle-light-bulbs/) - LeetCode
