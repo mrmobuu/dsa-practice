@@ -153,3 +153,4 @@
 - [319. Bulb Switcher](leetcode/0319-bulb-switcher/) - LeetCode
 - [3842. Toggle Light Bulbs](leetcode/3842-toggle-light-bulbs/) - LeetCode
 - [258. Add Digits](leetcode/0258-add-digits/) - LeetCode
+- [2022. Convert 1D Array Into 2D Array](leetcode/2022-convert-1d-array-into-2d-array/) - LeetCode
