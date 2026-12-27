@@ -41,4 +41,5 @@ Since 2 has only one digit, return it.
 | Solution | Language | Runtime | Memory | Tests passed | Saved |
 |---|---|---|---|---|---|
 | [add-digits.cpp](add-digits.cpp) | C++ | 0 ms, beats 100.00% | 9.4 MB, beats 5.37% | 1101/1101 | [2026-12-27](https://leetcode.com/submissions/detail/2225595325/) |
+| [add-digits-2.cpp](add-digits-2.cpp) | C++ | 0 ms, beats 100.00% | 8.7 MB, beats 5.37% | 1101/1101 | [2026-12-27](https://leetcode.com/submissions/detail/2225606851/) |
 <!-- solvelogs:solutions:end -->
