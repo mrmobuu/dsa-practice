@@ -156,3 +156,4 @@
 - [2022. Convert 1D Array Into 2D Array](leetcode/2022-convert-1d-array-into-2d-array/) - LeetCode
 - [2023. Number of Pairs of Strings With Concatenation Equal to Target](leetcode/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target/) - LeetCode
 - [2024. Maximize the Confusion of an Exam](leetcode/2024-maximize-the-confusion-of-an-exam/) - LeetCode
+- [3894. Traffic Signal Color](leetcode/3894-traffic-signal-color/) - LeetCode
