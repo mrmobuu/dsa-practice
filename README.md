@@ -154,3 +154,4 @@
 - [3842. Toggle Light Bulbs](leetcode/3842-toggle-light-bulbs/) - LeetCode
 - [258. Add Digits](leetcode/0258-add-digits/) - LeetCode
 - [2022. Convert 1D Array Into 2D Array](leetcode/2022-convert-1d-array-into-2d-array/) - LeetCode
+- [2023. Number of Pairs of Strings With Concatenation Equal to Target](leetcode/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target/) - LeetCode
