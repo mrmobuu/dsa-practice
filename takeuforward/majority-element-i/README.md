@@ -27,4 +27,5 @@
 |---|---|---|---|---|---|
 | [majority-element-i.cpp](majority-element-i.cpp) | C++ | 0.442 | 417.44 KiB | 197/197 | 2026-10-12 |
 | [majority-element-i-2.cpp](majority-element-i-2.cpp) | C++ | 0.441 | 417.19 KiB | 197/197 | 2026-10-12 |
+| [majority-element-i-3.cpp](majority-element-i-3.cpp) | C++ | 0.133 | 200.37 KiB | 197/197 | 2027-01-01 |
 <!-- solvelogs:solutions:end -->
