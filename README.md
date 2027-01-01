@@ -158,3 +158,4 @@
 - [2024. Maximize the Confusion of an Exam](leetcode/2024-maximize-the-confusion-of-an-exam/) - LeetCode
 - [3894. Traffic Signal Color](leetcode/3894-traffic-signal-color/) - LeetCode
 - [2053. Kth Distinct String in an Array](leetcode/2053-kth-distinct-string-in-an-array/) - LeetCode
+- [278. First Bad Version](leetcode/0278-first-bad-version/) - LeetCode
