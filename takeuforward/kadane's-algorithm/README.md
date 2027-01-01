@@ -27,4 +27,5 @@
 |---|---|---|---|---|---|
 | [kadane's-algorithm.cpp](kadane's-algorithm.cpp) | C++ | 0.029 | 397.14 KiB | 121/121 | - |
 | [kadane's-algorithm-2.cpp](kadane's-algorithm-2.cpp) | C++ | 0.029 | 396.99 KiB | 121/121 | 2026-10-22 |
+| [kadane's-algorithm-3.cpp](kadane's-algorithm-3.cpp) | C++ | 0.026 | 200.43 KiB | 121/121 | 2027-01-01 |
 <!-- solvelogs:solutions:end -->
