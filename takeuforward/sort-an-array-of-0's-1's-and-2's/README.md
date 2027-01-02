@@ -26,4 +26,5 @@
 | Solution | Language | Runtime | Memory | Tests passed | Saved |
 |---|---|---|---|---|---|
 | [sort-an-array-of-0's-1's-and-2's.cpp](sort-an-array-of-0's-1's-and-2's.cpp) | C++ | 0.036 | 398.00 KiB | 117/117 | 2026-10-14 |
+| [sort-an-array-of-0's-1's-and-2's-2.cpp](sort-an-array-of-0's-1's-and-2's-2.cpp) | C++ | 0.032 | 200.88 KiB | 117/117 | 2027-01-02 |
 <!-- solvelogs:solutions:end -->
