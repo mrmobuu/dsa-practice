@@ -26,4 +26,5 @@
 | Solution | Language | Runtime | Memory | Tests passed | Saved |
 |---|---|---|---|---|---|
 | [4-sum.cpp](4-sum.cpp) | C++ | 0.511 | 216.89 KiB | 70/70 | 2027-01-02 |
+| [4-sum-2.cpp](4-sum-2.cpp) | C++ | 0.463 | 216.28 KiB | 70/70 | 2027-01-02 |
 <!-- solvelogs:solutions:end -->
